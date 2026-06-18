@@ -1,0 +1,6 @@
+Gaussian Models Results (pT=0.1)
+==================================================
+  Model         minDCF    actDCF
+  MVG           0.2629    0.3051
+  Tied MVG      0.3628    0.4061
+  Naive Bayes   0.2570    0.3022

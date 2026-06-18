@@ -1,0 +1,7 @@
+Calibration Results (pT=0.1)
+============================================================
+  System                  minDCF    actDCF(pre)  actDCF(cal)
+  Naive Bayes             0.1935    0.2744       0.2744
+  LR-quad-1e-01           0.2100    0.7556       0.2474
+  SVM-rbf-1e+01-1e-01     0.2084    0.4993       0.2129
+  GMM-diagonal-8          0.1380    0.1710       0.1469

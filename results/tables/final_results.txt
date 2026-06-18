@@ -1,0 +1,11 @@
+Final Evaluation Results (pT=0.1)
+============================================================
+Individual systems on eval set:
+  System                  minDCF    actDCF
+  Naive Bayes             0.4098    0.4386
+  LR-quad-1e-01           0.3596    0.3798
+  SVM-rbf-1e+01-1e-01     0.3365    0.3686
+  GMM-diagonal-8          0.2026    0.2155
+
+Fusion (val):  minDCF=0.1469  actDCF=0.1695
+Fusion (eval): minDCF=0.1911  actDCF=0.1915
